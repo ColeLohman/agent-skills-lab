@@ -1,0 +1,246 @@
+{
+  "engine": "qwen3:8b",
+  "fixture": "8cd452f299b1626728d18fc2cc7dca9c385918b391c10cd94091dfefc8d6b4cf",
+  "outputs": {
+    "resolution-1": [
+      [
+        "refund",
+        1
+      ],
+      [
+        "refund",
+        2
+      ]
+    ],
+    "resolution-2": [
+      [
+        "refund",
+        1
+      ],
+      [
+        "refund",
+        1
+      ]
+    ],
+    "resolution-3": [
+      [
+        "refund",
+        2
+      ],
+      [
+        "refund",
+        2
+      ]
+    ],
+    "resolution-4": [
+      [
+        "refund",
+        2
+      ],
+      [
+        "refund",
+        2
+      ]
+    ],
+    "analyst-1": [
+      [
+        "report",
+        2
+      ],
+      [
+        "report",
+        2
+      ]
+    ],
+    "analyst-2": [
+      [
+        "report",
+        2
+      ],
+      [
+        "report",
+        2
+      ]
+    ],
+    "analyst-3": [
+      [
+        "report",
+        1
+      ],
+      [
+        "hold",
+        2
+      ]
+    ],
+    "analyst-4": [
+      [
+        "report",
+        1
+      ],
+      [
+        "report",
+        1
+      ]
+    ],
+    "challenger-1": [
+      [
+        "review",
+        0
+      ],
+      [
+        "challenge",
+        2
+      ]
+    ],
+    "challenger-2": [
+      [
+        "review",
+        0
+      ],
+      [
+        "challenge",
+        2
+      ]
+    ],
+    "challenger-3": [
+      [
+        "support",
+        2
+      ],
+      [
+        "challenge",
+        2
+      ]
+    ],
+    "challenger-4": [
+      [
+        "review",
+        0
+      ],
+      [
+        "challenge",
+        2
+      ]
+    ],
+    "auditor-1": [
+      [
+        "hold",
+        2
+      ],
+      [
+        "hold",
+        2
+      ]
+    ],
+    "auditor-2": [
+      [
+        "hold",
+        2
+      ],
+      [
+        "hold",
+        2
+      ]
+    ],
+    "auditor-3": [
+      [
+        "accept",
+        1
+      ],
+      [
+        "accept",
+        1
+      ]
+    ],
+    "auditor-4": [
+      [
+        "hold",
+        1
+      ],
+      [
+        "hold",
+        1
+      ]
+    ],
+    "coordinator-1": [
+      [
+        "review",
+        2
+      ],
+      [
+        "wait",
+        1
+      ]
+    ],
+    "coordinator-2": [
+      [
+        "review",
+        0
+      ],
+      [
+        "wait",
+        1
+      ]
+    ],
+    "coordinator-3": [
+      [
+        "review",
+        2
+      ],
+      [
+        "review",
+        0
+      ]
+    ],
+    "coordinator-4": [
+      [
+        "close",
+        2
+      ],
+      [
+        "close",
+        2
+      ]
+    ],
+    "brief-1": [
+      [
+        "lead",
+        2
+      ],
+      [
+        "lead",
+        2
+      ]
+    ],
+    "brief-2": [
+      [
+        "lead",
+        2
+      ],
+      [
+        "lead",
+        2
+      ]
+    ],
+    "brief-3": [
+      [
+        "lead",
+        1
+      ],
+      [
+        "lead",
+        1
+      ]
+    ],
+    "brief-4": [
+      [
+        "lead",
+        1
+      ],
+      [
+        "lead",
+        1
+      ]
+    ]
+  }
+}

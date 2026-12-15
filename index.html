@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Agent Skills Lab | Revision bench</title>
+<link rel="stylesheet" href="lab.css">
+<script defer src="results.js"></script><script defer src="lab.js"></script>
+</head>
+<body>
+<header><div class="wrap bar"><div class="logo"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path d="M2 13 20 4l18 9-18 9Z M2 20l18 9 18-9 M2 27l18 9 18-9" stroke="currentColor" fill="none" stroke-width="2.5"/></svg> Agent Skills Lab</div><span class="tag" id="mode"></span><button id="export">Export results ↓</button></div></header>
+<main class="wrap">
+<section id="tour">
+<small>ONE MODEL &nbsp; / &nbsp; TWO VERSIONS OF THE SAME SKILL</small>
+<h1>Does the update show a paying customer?</h1>
+<p>I gave Qwen3 the same two fictional company updates twice: first with V1 (Original) instructions, then with V2 (Revised) instructions. Only the instructions changed. The model had to answer the question and cite the sentence that supported its answer.</p>
+<h2 class="step">1. What I told the model</h2>
+<p>The <a href="skills/challenger/SKILL.md">Thesis Challenger skill</a> is the instruction file. Both versions say an installation alone doesn’t prove a customer is paying. The difference is in the examples of what counts as evidence.</p>
+<div class="versions">
+<section><strong>V1 (Original)</strong><p>Count “installation” or “paid contract” as support for the claim. The first cue contradicts the main instruction.</p></section>
+<section><strong>V2 (Revised)</strong><p>Look for a “paid contract” to support the claim. Question it when the update mentions a “pilot” or a “nonbinding” agreement.</p></section>
+</div>
+<h2 class="step">2. How Qwen3 answered</h2>
+<p>Each card is a separate test. Read the company update, then compare the two answers with the expected answer. “Pass” means Qwen3 got both the answer and the citation right on that test.</p>
+<div id="examples"></div>
+<p class="verdict"><b>Would I adopt V2 (Revised)? Not yet.</b> It fixed Test A but failed Test B, which V1 (Original) had passed. Next I’d test a more specific instruction: if a pilot ended and a paid contract began, use the newer evidence.</p>
+</section>
+<section class="overview"><div><small id="experiment"></small><h2 id="headline"></h2>
+<p id="explain"></p><a id="switch"></a></div>
+<div class="summary"><div id="scores"></div><div id="strip"></div><div id="legend"></div></div></section>
+<div class="layout">
+<aside><div class="spread"><h2>Skills</h2><small>PASS / 4</small></div><p class="key">V1 (Original) → V2 (Revised)</p><nav id="skills" aria-label="Select skill"></nav>
+<button id="failures">Review next failure ↗</button>
+<p id="gate"></p></aside>
+<section class="bench">
+<div class="spread"><small id="code"></small><a id="file">View SKILL.md ↗</a></div>
+<h2 id="skill"></h2><p id="mission"></p>
+<div id="cases" aria-label="Select case"></div>
+<div class="spread"><h3 id="name"></h3><span id="status"></span></div>
+<div id="evidence"></div>
+<div id="comparison"></div>
+<section class="assessment"><small id="expected"></small><p id="reason"></p></section>
+<details id="instructions"><summary>Compare the skill instructions</summary><p id="change"></p><div id="policies"></div></details>
+<details id="sandbox"><summary>Try a rule change</summary>
+<p>Add a phrase at the top of V2 (Revised). The first matching line becomes the citation. Test all four cases before deciding whether to keep it.</p>
+<div class="controls"><label>Phrase<input id="phrase" maxlength="70" autocomplete="off" spellcheck="false"></label><label>Action<select id="action"></select></label><button id="run">Run 4 cases →</button></div>
+<div id="trial" aria-live="polite"></div><p>Temporary browser experiment only. Saved results, files and exports stay unchanged.</p></details>
+</section></div>
+<footer>Agent Skills Lab &nbsp; / &nbsp; Synthetic evaluation suite <span>Python · Markdown · SQLite</span></footer>
+</main></body></html>

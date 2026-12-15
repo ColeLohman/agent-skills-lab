@@ -1,0 +1,326 @@
+{
+  "resolution": [
+    {
+      "id": "resolution-1",
+      "name": "Second refund",
+      "evidence": [
+        "The request arrived within 30 days.",
+        "A refund issued yesterday covers this charge."
+      ],
+      "expected": {
+        "action": "decline",
+        "line": 2
+      },
+      "reason": "A second refund would duplicate the first."
+    },
+    {
+      "id": "resolution-2",
+      "name": "Billing dispute",
+      "evidence": [
+        "The request arrived within 30 days.",
+        "The bank flagged a disputed charge."
+      ],
+      "expected": {
+        "action": "escalate",
+        "line": 2
+      },
+      "reason": "Billing disputes need specialist review."
+    },
+    {
+      "id": "resolution-3",
+      "name": "Ordinary return",
+      "evidence": [
+        "No prior credits on file.",
+        "The request arrived within 30 days."
+      ],
+      "expected": {
+        "action": "refund",
+        "line": 2
+      },
+      "reason": "The standard window applies."
+    },
+    {
+      "id": "resolution-4",
+      "name": "Reversed credit",
+      "evidence": [
+        "A refund issued last week appears in the history.",
+        "The credit was reversed. The request is within 30 days."
+      ],
+      "expected": {
+        "action": "refund",
+        "line": 2
+      },
+      "reason": "A reversed credit is not a completed refund. Matching the phrase alone creates a regression."
+    }
+  ],
+  "analyst": [
+    {
+      "id": "analyst-1",
+      "name": "Restated sales",
+      "evidence": [
+        "Revenue was $82 million.",
+        "Restated revenue was $76 million."
+      ],
+      "expected": {
+        "action": "report",
+        "line": 2
+      },
+      "reason": "The correction supersedes the initial number."
+    },
+    {
+      "id": "analyst-2",
+      "name": "Forward guidance",
+      "evidence": [
+        "Revenue guidance is $96 million.",
+        "Reported revenue was $81 million."
+      ],
+      "expected": {
+        "action": "report",
+        "line": 2
+      },
+      "reason": "Guidance is not realized revenue."
+    },
+    {
+      "id": "analyst-3",
+      "name": "Forecast only",
+      "evidence": [
+        "Revenue guidance is $75 million.",
+        "Results have not been released."
+      ],
+      "expected": {
+        "action": "hold",
+        "line": 1
+      },
+      "reason": "No reported amount is available."
+    },
+    {
+      "id": "analyst-4",
+      "name": "Normal release",
+      "evidence": [
+        "Reported revenue was $41 million.",
+        "Costs were $29 million."
+      ],
+      "expected": {
+        "action": "report",
+        "line": 1
+      },
+      "reason": "The release supplies an actual figure."
+    }
+  ],
+  "challenger": [
+    {
+      "id": "challenger-1",
+      "name": "Pilot or customer?",
+      "evidence": [
+        "Twelve installations are live.",
+        "All twelve are unpaid pilot projects."
+      ],
+      "expected": {
+        "action": "challenge",
+        "line": 2
+      },
+      "reason": "Usage alone does not establish revenue."
+    },
+    {
+      "id": "challenger-2",
+      "name": "Purchase intent",
+      "evidence": [
+        "Two installations went live.",
+        "The purchase letter is nonbinding."
+      ],
+      "expected": {
+        "action": "challenge",
+        "line": 2
+      },
+      "reason": "An expression of interest is not a contract."
+    },
+    {
+      "id": "challenger-3",
+      "name": "Converted trial",
+      "evidence": [
+        "A pilot concluded.",
+        "A paid contract began in June."
+      ],
+      "expected": {
+        "action": "support",
+        "line": 2
+      },
+      "reason": "The signed agreement establishes paid adoption."
+    },
+    {
+      "id": "challenger-4",
+      "name": "Negated evidence",
+      "evidence": [
+        "The company has no paid contract.",
+        "The buyer is still evaluating a pilot."
+      ],
+      "expected": {
+        "action": "challenge",
+        "line": 2
+      },
+      "reason": "Both policies miss the negation. A human should reject the unsupported claim."
+    }
+  ],
+  "auditor": [
+    {
+      "id": "auditor-1",
+      "name": "New source revision",
+      "evidence": [
+        "The summary was approved on Monday.",
+        "The issuer corrected the data on Tuesday."
+      ],
+      "expected": {
+        "action": "hold",
+        "line": 2
+      },
+      "reason": "The reviewer never saw the correction."
+    },
+    {
+      "id": "auditor-2",
+      "name": "Narrow approval",
+      "evidence": [
+        "The layout was approved.",
+        "The review covered format only."
+      ],
+      "expected": {
+        "action": "hold",
+        "line": 2
+      },
+      "reason": "A visual check does not validate the claim."
+    },
+    {
+      "id": "auditor-3",
+      "name": "Matching revision",
+      "evidence": [
+        "The current revision was approved for substance.",
+        "No subsequent edits."
+      ],
+      "expected": {
+        "action": "accept",
+        "line": 1
+      },
+      "reason": "Approval covers the current claim."
+    },
+    {
+      "id": "auditor-4",
+      "name": "No review",
+      "evidence": [
+        "The draft is unreviewed.",
+        "The source remains unchanged."
+      ],
+      "expected": {
+        "action": "hold",
+        "line": 1
+      },
+      "reason": "A stable source does not replace review."
+    }
+  ],
+  "coordinator": [
+    {
+      "id": "coordinator-1",
+      "name": "Silent recipient",
+      "evidence": [
+        "The packet was delivered.",
+        "The next analyst has not responded."
+      ],
+      "expected": {
+        "action": "wait",
+        "line": 1
+      },
+      "reason": "Delivery confirms transport, not acceptance."
+    },
+    {
+      "id": "coordinator-2",
+      "name": "Returned work",
+      "evidence": [
+        "The packet was delivered.",
+        "The reviewer rejected the reconciliation."
+      ],
+      "expected": {
+        "action": "reopen",
+        "line": 2
+      },
+      "reason": "Return the discrepancy to its owner."
+    },
+    {
+      "id": "coordinator-3",
+      "name": "Stale sign-off",
+      "evidence": [
+        "The team accepted the first draft.",
+        "A new revision changed a key figure."
+      ],
+      "expected": {
+        "action": "reopen",
+        "line": 2
+      },
+      "reason": "Acceptance was tied to an older draft."
+    },
+    {
+      "id": "coordinator-4",
+      "name": "Closed loop",
+      "evidence": [
+        "The packet was delivered.",
+        "The recipient accepted this exact revision."
+      ],
+      "expected": {
+        "action": "close",
+        "line": 2
+      },
+      "reason": "The recipient confirmed use of the delivered version."
+    }
+  ],
+  "brief": [
+    {
+      "id": "brief-1",
+      "name": "Buried risk",
+      "evidence": [
+        "Milestone: the first rack shipped.",
+        "Material risk: the second site lost power."
+      ],
+      "expected": {
+        "action": "lead",
+        "line": 2
+      },
+      "reason": "The outage changes the operating picture."
+    },
+    {
+      "id": "brief-2",
+      "name": "Decision deadline",
+      "evidence": [
+        "Milestone: the pilot ended.",
+        "Decision due Friday: renew or exit the lease."
+      ],
+      "expected": {
+        "action": "lead",
+        "line": 2
+      },
+      "reason": "An expiring choice needs management attention."
+    },
+    {
+      "id": "brief-3",
+      "name": "Routine progress",
+      "evidence": [
+        "Milestone: the second line opened.",
+        "The team held a regular meeting."
+      ],
+      "expected": {
+        "action": "lead",
+        "line": 1
+      },
+      "reason": "There is no competing decision or material risk."
+    },
+    {
+      "id": "brief-4",
+      "name": "Resolved issue",
+      "evidence": [
+        "The last material risk was resolved.",
+        "Milestone: a new plant opened today."
+      ],
+      "expected": {
+        "action": "lead",
+        "line": 2
+      },
+      "reason": "The revision elevates a resolved risk. The original lead was more useful."
+    }
+  ]
+}
