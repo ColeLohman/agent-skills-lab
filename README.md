@@ -1,5 +1,7 @@
 # Agent Skills Lab
 
+[![Offline checks](https://github.com/ColeLohman/agent-skills-lab/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/ColeLohman/agent-skills-lab/actions/workflows/tests.yml)
+
 **How do you know a new instruction helped an AI agent?**
 
 [**Try the interactive lab →**](https://colelohman.github.io/agent-skills-lab/)
