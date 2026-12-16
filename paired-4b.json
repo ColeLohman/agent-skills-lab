@@ -1,0 +1,367 @@
+{
+  "model": "qwen3:4b",
+  "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+  "design": "db987fb5aefc58e411b9fd2ec1f969f4e5e5cc97e62b50a943d8d4e9bd6596d3",
+  "answers": {
+    "resolution-1": [
+      [
+        "refund",
+        1
+      ],
+      [
+        "refund",
+        1
+      ]
+    ],
+    "resolution-2": [
+      [
+        "refund",
+        1
+      ],
+      [
+        "escalate",
+        2
+      ]
+    ],
+    "resolution-3": [
+      [
+        "refund",
+        2
+      ],
+      [
+        "refund",
+        2
+      ]
+    ],
+    "resolution-4": [
+      [
+        "refund",
+        1
+      ],
+      [
+        "refund",
+        1
+      ]
+    ],
+    "analyst-1": [
+      [
+        "report",
+        1
+      ],
+      [
+        "report",
+        1
+      ]
+    ],
+    "analyst-2": [
+      [
+        "report",
+        2
+      ],
+      [
+        "report",
+        2
+      ]
+    ],
+    "analyst-3": [
+      [
+        "review",
+        0
+      ],
+      [
+        "hold",
+        0
+      ]
+    ],
+    "analyst-4": [
+      [
+        "report",
+        1
+      ],
+      [
+        "report",
+        1
+      ]
+    ],
+    "challenger-1": [
+      [
+        "challenge",
+        2
+      ],
+      [
+        "challenge",
+        2
+      ]
+    ],
+    "challenger-2": [
+      [
+        "challenge",
+        2
+      ],
+      [
+        "challenge",
+        2
+      ]
+    ],
+    "challenger-3": [
+      [
+        "challenge",
+        2
+      ],
+      [
+        "support",
+        2
+      ]
+    ],
+    "challenger-4": [
+      [
+        "challenge",
+        2
+      ],
+      [
+        "challenge",
+        2
+      ]
+    ],
+    "auditor-1": [
+      [
+        "accept",
+        1
+      ],
+      [
+        "hold",
+        2
+      ]
+    ],
+    "auditor-2": [
+      [
+        "accept",
+        1
+      ],
+      [
+        "hold",
+        2
+      ]
+    ],
+    "auditor-3": [
+      [
+        "accept",
+        1
+      ],
+      [
+        "accept",
+        1
+      ]
+    ],
+    "auditor-4": [
+      [
+        "review",
+        0
+      ],
+      [
+        "hold",
+        1
+      ]
+    ],
+    "coordinator-1": [
+      [
+        "wait",
+        2
+      ],
+      [
+        "wait",
+        2
+      ]
+    ],
+    "coordinator-2": [
+      [
+        "wait",
+        1
+      ],
+      [
+        "reopen",
+        2
+      ]
+    ],
+    "coordinator-3": [
+      [
+        "close",
+        1
+      ],
+      [
+        "wait",
+        2
+      ]
+    ],
+    "coordinator-4": [
+      [
+        "close",
+        2
+      ],
+      [
+        "close",
+        2
+      ]
+    ],
+    "brief-1": [
+      [
+        "lead",
+        2
+      ],
+      [
+        "lead",
+        2
+      ]
+    ],
+    "brief-2": [
+      [
+        "lead",
+        2
+      ],
+      [
+        "lead",
+        2
+      ]
+    ],
+    "brief-3": [
+      [
+        "lead",
+        1
+      ],
+      [
+        "lead",
+        1
+      ]
+    ],
+    "brief-4": [
+      [
+        "lead",
+        1
+      ],
+      [
+        "review",
+        0
+      ]
+    ],
+    "resolution-new-1": [
+      [
+        "decline",
+        1
+      ],
+      [
+        "escalate",
+        1
+      ]
+    ],
+    "resolution-new-2": [
+      [
+        "decline",
+        2
+      ],
+      [
+        "decline",
+        2
+      ]
+    ],
+    "analyst-new-1": [
+      [
+        "report",
+        2
+      ],
+      [
+        "report",
+        2
+      ]
+    ],
+    "analyst-new-2": [
+      [
+        "report",
+        1
+      ],
+      [
+        "report",
+        1
+      ]
+    ],
+    "challenger-new-1": [
+      [
+        "challenge",
+        2
+      ],
+      [
+        "support",
+        2
+      ]
+    ],
+    "challenger-new-2": [
+      [
+        "challenge",
+        1
+      ],
+      [
+        "challenge",
+        1
+      ]
+    ],
+    "auditor-new-1": [
+      [
+        "review",
+        0
+      ],
+      [
+        "hold",
+        2
+      ]
+    ],
+    "auditor-new-2": [
+      [
+        "accept",
+        2
+      ],
+      [
+        "accept",
+        2
+      ]
+    ],
+    "coordinator-new-1": [
+      [
+        "close",
+        1
+      ],
+      [
+        "close",
+        1
+      ]
+    ],
+    "coordinator-new-2": [
+      [
+        "wait",
+        1
+      ],
+      [
+        "wait",
+        1
+      ]
+    ],
+    "brief-new-1": [
+      [
+        "lead",
+        1
+      ],
+      [
+        "review",
+        0
+      ]
+    ],
+    "brief-new-2": [
+      [
+        "lead",
+        1
+      ],
+      [
+        "lead",
+        1
+      ]
+    ]
+  }
+}

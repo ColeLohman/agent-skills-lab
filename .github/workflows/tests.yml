@@ -14,3 +14,24 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -B -m unittest discover -v
+
+  # One-time release, restricted to the reviewed transition on main.
+  # Future releases require a separate explicit decision.
+  release:
+    needs: test
+    if: >-
+      github.event_name == 'push' && github.ref == 'refs/heads/main' &&
+      github.repository == 'ColeLohman/agent-skills-lab' &&
+      github.event.before == '666f0559cee050dbd6d01f725744620e8d7f24f3' &&
+      github.event.head_commit.message == 'Release v1.0.0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      contents: write
+    steps:
+      - name: Publish the tested revision without checking out repository code
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v1.0.0 --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --title "v1.0.0" --notes "First versioned public release. [Release notes](https://github.com/$GITHUB_REPOSITORY/blob/$GITHUB_SHA/CHANGELOG.md)"

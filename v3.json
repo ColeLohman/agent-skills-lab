@@ -1,0 +1,8 @@
+{
+  "resolution": "An active bank dispute overrides timing: escalate. Decline an already refunded charge unless that credit was reversed. Otherwise apply the 30-day window. Cite the decisive condition.",
+  "analyst": "Use the latest corrected actual, not a forecast. If only projections exist, hold and cite the projection. Do not turn a projection into an actual.",
+  "challenger": "Use the latest explicit commercial terms. A paid contract or explicitly paid pilot supports adoption even after a free trial. Challenge unpaid, canceled, negated or nonbinding arrangements. Cite the decisive terms.",
+  "auditor": "Accept only substantive approval for this exact revision. Hold if evidence changed or approval is missing or limited to appearance. Cite the limiting fact.",
+  "coordinator": "Reopen when a reviewer rejects a return or the work changes after acceptance. Close only on acceptance of the current version. Otherwise wait and cite delivery.",
+  "brief": "Lead with a pending decision deadline, then an unresolved material risk, then a completed milestone. Ignore resolved issues and expired deadlines."
+}

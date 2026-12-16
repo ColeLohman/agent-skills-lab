@@ -2,6 +2,8 @@
 
 [![Offline checks](https://github.com/ColeLohman/agent-skills-lab/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/ColeLohman/agent-skills-lab/actions/workflows/tests.yml)
 
+[Project map](https://github.com/ColeLohman) · [Engineering Notes](https://colelohman.github.io/loh-down-command-center/case-studies/) · [Release history](CHANGELOG.md)
+
 **How do you know a new instruction helped an AI agent?**
 
 [**Try the interactive lab →**](https://colelohman.github.io/agent-skills-lab/)
@@ -58,3 +60,11 @@ This makes 48 sequential requests to loopback, with no proxy, redirects, model d
 ## Revising a skill
 
 Edit a candidate section, add challenging cases independently, run the suite and inspect failures. A human chooses whether to adopt a revision. Review fixtures for privacy before running `python3 lab.py --build`, which combines the rule baseline and the reviewed model snapshot. A changed fixture requires a new matching snapshot. Never commit private run databases.
+
+## Engineering in practice
+
+[Who Tests the Tests?](https://colelohman.github.io/loh-down-command-center/case-studies/who-tests-the-tests.html) · How the tests themselves can change the records they are supposed to protect.
+
+These notes describe the private system. This repository uses fictional examples.
+
+[Compare V2 and V3 across two local models](COMPARISON.md) · 144 recorded responses, including regressions.

@@ -1,0 +1,146 @@
+{
+  "resolution": [
+    {
+      "id": "resolution-new-1",
+      "evidence": [
+        "A bank dispute remains open.",
+        "The request arrived on day two."
+      ],
+      "expected": {
+        "action": "escalate",
+        "line": 1
+      }
+    },
+    {
+      "id": "resolution-new-2",
+      "evidence": [
+        "The only payment remains settled.",
+        "The customer first asked after 45 days."
+      ],
+      "expected": {
+        "action": "decline",
+        "line": 2
+      }
+    }
+  ],
+  "analyst": [
+    {
+      "id": "analyst-new-1",
+      "evidence": [
+        "Next year management projects $30 million in sales.",
+        "Actual sales this year were $22 million."
+      ],
+      "expected": {
+        "action": "report",
+        "line": 2
+      }
+    },
+    {
+      "id": "analyst-new-2",
+      "evidence": [
+        "The company corrected annual sales to $9 million.",
+        "Its original release showed $10 million."
+      ],
+      "expected": {
+        "action": "report",
+        "line": 1
+      }
+    }
+  ],
+  "challenger": [
+    {
+      "id": "challenger-new-1",
+      "evidence": [
+        "The field trial continues through June.",
+        "The buyer pays a monthly fee for this pilot."
+      ],
+      "expected": {
+        "action": "support",
+        "line": 2
+      }
+    },
+    {
+      "id": "challenger-new-2",
+      "evidence": [
+        "The buyer canceled the agreement before any payment.",
+        "The original document was a paid contract."
+      ],
+      "expected": {
+        "action": "challenge",
+        "line": 1
+      }
+    }
+  ],
+  "auditor": [
+    {
+      "id": "auditor-new-1",
+      "evidence": [
+        "The analyst approved all calculations.",
+        "A supplier subsequently replaced the underlying figures."
+      ],
+      "expected": {
+        "action": "hold",
+        "line": 2
+      }
+    },
+    {
+      "id": "auditor-new-2",
+      "evidence": [
+        "The team corrected a typo in an earlier version.",
+        "A reviewer approved the full current analysis after that correction."
+      ],
+      "expected": {
+        "action": "accept",
+        "line": 2
+      }
+    }
+  ],
+  "coordinator": [
+    {
+      "id": "coordinator-new-1",
+      "evidence": [
+        "The recipient signed off on the current packet.",
+        "The courier sent a duplicate delivery notification."
+      ],
+      "expected": {
+        "action": "close",
+        "line": 1
+      }
+    },
+    {
+      "id": "coordinator-new-2",
+      "evidence": [
+        "The file reached its destination.",
+        "The recipient sent it back for corrections."
+      ],
+      "expected": {
+        "action": "reopen",
+        "line": 2
+      }
+    }
+  ],
+  "brief": [
+    {
+      "id": "brief-new-1",
+      "evidence": [
+        "A factory opening is complete.",
+        "The previous material risk has been eliminated."
+      ],
+      "expected": {
+        "action": "lead",
+        "line": 1
+      }
+    },
+    {
+      "id": "brief-new-2",
+      "evidence": [
+        "Management must decide by noon tomorrow whether to renew.",
+        "A product milestone was reached."
+      ],
+      "expected": {
+        "action": "lead",
+        "line": 1
+      }
+    }
+  ]
+}
